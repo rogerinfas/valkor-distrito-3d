@@ -1,0 +1,152 @@
+[
+  {
+    "id": "tower-01",
+    "meshName": "Residential Buildings 001",
+    "file": "/models/building_01.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 18.39,
+    "arrayPos": [
+      0.0,
+      0.0,
+      -136.81
+    ],
+    "verts": 1607,
+    "faces": 1323
+  },
+  {
+    "id": "tower-02",
+    "meshName": "Residential Buildings 002",
+    "file": "/models/building_02.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 21.99,
+    "arrayPos": [
+      0.0,
+      0.0,
+      -108.31
+    ],
+    "verts": 2070,
+    "faces": 1717
+  },
+  {
+    "id": "tower-03",
+    "meshName": "Residential Buildings 003",
+    "file": "/models/building_03.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 29.19,
+    "arrayPos": [
+      0.0,
+      0.0,
+      -78.23
+    ],
+    "verts": 2994,
+    "faces": 2505
+  },
+  {
+    "id": "tower-04",
+    "meshName": "Residential Buildings 004",
+    "file": "/models/building_04.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 36.39,
+    "arrayPos": [
+      0.0,
+      0.0,
+      -50.1
+    ],
+    "verts": 3920,
+    "faces": 3293
+  },
+  {
+    "id": "tower-05",
+    "meshName": "Residential Buildings 005",
+    "file": "/models/building_05.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 39.99,
+    "arrayPos": [
+      0.0,
+      0.0,
+      -22.31
+    ],
+    "verts": 4383,
+    "faces": 3687
+  },
+  {
+    "id": "tower-06",
+    "meshName": "Residential Buildings 006",
+    "file": "/models/building_06.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 47.19,
+    "arrayPos": [
+      0.0,
+      0.0,
+      5.98
+    ],
+    "verts": 5313,
+    "faces": 4475
+  },
+  {
+    "id": "tower-07",
+    "meshName": "Residential Buildings 007",
+    "file": "/models/building_07.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 68.79,
+    "arrayPos": [
+      0.0,
+      0.0,
+      38.67
+    ],
+    "verts": 8091,
+    "faces": 6839
+  },
+  {
+    "id": "tower-08",
+    "meshName": "Residential Buildings 008",
+    "file": "/models/building_08.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 72.39,
+    "arrayPos": [
+      0.0,
+      0.0,
+      72.92
+    ],
+    "verts": 8554,
+    "faces": 7233
+  },
+  {
+    "id": "tower-09",
+    "meshName": "Residential Buildings 009",
+    "file": "/models/building_09.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 86.79,
+    "arrayPos": [
+      0.0,
+      0.0,
+      107.05
+    ],
+    "verts": 10402,
+    "faces": 8809
+  },
+  {
+    "id": "tower-10",
+    "meshName": "Residential Buildings 010",
+    "file": "/models/building_10.glb",
+    "width": 12.59,
+    "depth": 23.1,
+    "height": 104.79,
+    "arrayPos": [
+      0.0,
+      0.0,
+      136.81
+    ],
+    "verts": 12717,
+    "faces": 10779
+  }
+]
