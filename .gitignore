@@ -1,0 +1,21 @@
+# Dependencias y build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Archivos temporales y logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Archivo combinado sin uso en runtime (se cargan las 10 torres individuales)
+public/models/residential_array.glb
